@@ -1,3 +1,4 @@
+import math
 class Solution:
     def minEatingSpeed(self, piles: list[int], h: int) -> int:
         lo, hi = 1, max(piles)
